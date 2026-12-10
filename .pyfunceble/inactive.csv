@@ -1,15 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-mm.chitika.net,AVAILABILITY,domains.list,2026-12-07 20:51:30.834406+00:00
-js.adsonar.com,AVAILABILITY,domains.list,2026-12-07 20:56:17.563610+00:00
-www.burstnet.com,AVAILABILITY,domains.list,2026-12-07 20:56:21.519318+00:00
-ads.heyzap.com,AVAILABILITY,domains.list,2026-12-07 20:56:21.808243+00:00
-cdn.merchenta.com,AVAILABILITY,domains.list,2026-12-07 20:56:22.091519+00:00
-imads.integral-marketing.com,AVAILABILITY,domains.list,2026-12-07 20:56:22.362084+00:00
-integral-marketing.com,AVAILABILITY,domains.list,2026-12-07 20:56:22.547713+00:00
-jsc.marketgid.com,AVAILABILITY,domains.list,2026-12-07 20:56:22.795999+00:00
-www.clickterra.net,AVAILABILITY,domains.list,2026-12-07 20:56:24.125964+00:00
-c2.popads.net,AVAILABILITY,domains.list,2026-12-07 20:56:24.382458+00:00
-p22.atemda.com,AVAILABILITY,domains.list,2026-12-07 20:56:35.098558+00:00
 2912a.v.fwmrm.net,AVAILABILITY,domains.list,2026-12-07 20:56:35.291075+00:00
 a.visualrevenue.com,AVAILABILITY,domains.list,2026-12-07 20:56:35.536152+00:00
 ad.directrev.com,AVAILABILITY,domains.list,2026-12-07 20:56:35.787372+00:00
@@ -177,3 +166,13 @@ jsn.dt07.net,AVAILABILITY,domains.list,2026-12-07 21:01:48.008481+00:00
 traffic.trafficposse.com,AVAILABILITY,domains.list,2026-12-07 21:01:48.477526+00:00
 ad.adtoma.com,AVAILABILITY,domains.list,2026-12-07 21:01:48.796777+00:00
 adcreative.naver.com,AVAILABILITY,domains.list,2026-12-07 21:01:49.388252+00:00
+www.smartadserver.com,AVAILABILITY,domains.list,2026-12-10 00:28:02.228989+00:00
+mm.chitika.net,AVAILABILITY,domains.list,2026-12-10 00:28:22.578220+00:00
+js.adsonar.com,AVAILABILITY,domains.list,2026-12-10 00:28:22.968591+00:00
+www.burstnet.com,AVAILABILITY,domains.list,2026-12-10 00:28:29.001449+00:00
+ads.heyzap.com,AVAILABILITY,domains.list,2026-12-10 00:28:29.265787+00:00
+cdn.merchenta.com,AVAILABILITY,domains.list,2026-12-10 00:28:29.557608+00:00
+jsc.marketgid.com,AVAILABILITY,domains.list,2026-12-10 00:28:30.584597+00:00
+www.clickterra.net,AVAILABILITY,domains.list,2026-12-10 00:28:31.814198+00:00
+c2.popads.net,AVAILABILITY,domains.list,2026-12-10 00:28:32.044084+00:00
+p22.atemda.com,AVAILABILITY,domains.list,2026-12-10 00:28:45.772505+00:00
