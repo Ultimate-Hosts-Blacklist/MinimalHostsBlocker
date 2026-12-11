@@ -1,19 +1,19 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 1,
     "end_datetime": "2026-12-10T00:46:21.528264",
     "end_epoch": 1796863581.528264,
     "issue_link": "https://github.com/ReddestDream/reddestdream.github.io/issues/new",
     "link": "https://raw.githubusercontent.com/ReddestDream/reddestdream.github.io/master/Projects/MinimalHosts/etc/MinimalHostsBlocker/minimalhosts",
     "name": "MinimalHostsBlocker",
-    "previous_end_datetime": "2026-12-08T12:11:56.586879",
-    "previous_end_epoch": 1796731916.586879,
-    "previous_start_datetime": "2026-12-08T11:58:42.683408",
-    "previous_start_epoch": 1796731122.683408,
+    "previous_end_datetime": "2026-12-10T00:46:21.528264",
+    "previous_end_epoch": 1796863581.528264,
+    "previous_start_datetime": "2026-12-10T00:13:34.186079",
+    "previous_start_epoch": 1796861614.186079,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://reddestdream.github.io/Projects/MinimalHosts/etc/MinimalHostsBlocker/minimalhosts",
-    "start_datetime": "2026-12-10T00:13:34.186079",
-    "start_epoch": 1796861614.186079
+    "start_datetime": "2026-12-11T04:31:26.342569",
+    "start_epoch": 1796963486.342569
 }
