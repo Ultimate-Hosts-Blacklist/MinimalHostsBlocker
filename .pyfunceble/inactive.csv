@@ -1,6 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-www.burstnet.com,AVAILABILITY,domains.list,2026-12-16 01:42:32.169785+00:00
-mm.chitika.net,AVAILABILITY,domains.list,2026-12-16 01:42:59.220307+00:00
 js.adsonar.com,AVAILABILITY,domains.list,2026-12-16 01:42:59.767205+00:00
 ads.heyzap.com,AVAILABILITY,domains.list,2026-12-16 01:43:00.013091+00:00
 cdn.merchenta.com,AVAILABILITY,domains.list,2026-12-16 01:43:00.258954+00:00
@@ -174,3 +172,5 @@ traffic.trafficposse.com,AVAILABILITY,domains.list,2026-12-16 01:49:25.584792+00
 ad.adtoma.com,AVAILABILITY,domains.list,2026-12-16 01:49:25.918273+00:00
 adcreative.naver.com,AVAILABILITY,domains.list,2026-12-16 01:49:26.882290+00:00
 www.smartadserver.com,AVAILABILITY,domains.list,2026-12-16 19:54:26.824214+00:00
+www.burstnet.com,AVAILABILITY,domains.list,2026-12-17 16:19:25.273406+00:00
+mm.chitika.net,AVAILABILITY,domains.list,2026-12-17 16:19:35.666825+00:00
