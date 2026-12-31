@@ -1,18 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-www.smartadserver.com,AVAILABILITY,domains.list,2026-12-29 19:31:22.778519+00:00
-cdn.directtrk.com,AVAILABILITY,domains.list,2026-12-29 19:31:32.018130+00:00
-www.burstnet.com,AVAILABILITY,domains.list,2026-12-29 19:31:34.165146+00:00
-mm.chitika.net,AVAILABILITY,domains.list,2026-12-29 19:31:44.555779+00:00
-js.adsonar.com,AVAILABILITY,domains.list,2026-12-29 19:31:44.867968+00:00
-cdn.merchenta.com,AVAILABILITY,domains.list,2026-12-29 19:31:45.165349+00:00
-jsc.marketgid.com,AVAILABILITY,domains.list,2026-12-29 19:31:45.546106+00:00
-www.clickterra.net,AVAILABILITY,domains.list,2026-12-29 19:31:46.031452+00:00
-c2.popads.net,AVAILABILITY,domains.list,2026-12-29 19:31:46.258036+00:00
-p22.atemda.com,AVAILABILITY,domains.list,2026-12-29 19:32:02.584473+00:00
-2912a.v.fwmrm.net,AVAILABILITY,domains.list,2026-12-29 19:32:02.807924+00:00
-a.visualrevenue.com,AVAILABILITY,domains.list,2026-12-29 19:32:03.188761+00:00
-ad.directrev.com,AVAILABILITY,domains.list,2026-12-29 19:32:03.409615+00:00
-ad.leadbolt.net,AVAILABILITY,domains.list,2026-12-29 19:32:16.265314+00:00
 ad.yieldmanager.com,AVAILABILITY,domains.list,2026-12-29 19:32:18.994176+00:00
 ad1.emediate.dk,AVAILABILITY,domains.list,2026-12-29 19:32:19.565435+00:00
 adb.nikkei.co.jp,AVAILABILITY,domains.list,2026-12-29 19:32:19.984696+00:00
@@ -172,3 +158,16 @@ jsn.dt07.net,AVAILABILITY,domains.list,2026-12-29 19:35:18.705640+00:00
 traffic.trafficposse.com,AVAILABILITY,domains.list,2026-12-29 19:35:18.911866+00:00
 ad.adtoma.com,AVAILABILITY,domains.list,2026-12-29 19:35:19.122998+00:00
 adcreative.naver.com,AVAILABILITY,domains.list,2026-12-29 19:35:19.544566+00:00
+cdn.directtrk.com,AVAILABILITY,domains.list,2026-12-31 16:14:26.638611+00:00
+www.burstnet.com,AVAILABILITY,domains.list,2026-12-31 16:14:28.941676+00:00
+mm.chitika.net,AVAILABILITY,domains.list,2026-12-31 16:14:50.583197+00:00
+js.adsonar.com,AVAILABILITY,domains.list,2026-12-31 16:14:50.913417+00:00
+cdn.merchenta.com,AVAILABILITY,domains.list,2026-12-31 16:14:51.288106+00:00
+jsc.marketgid.com,AVAILABILITY,domains.list,2026-12-31 16:14:51.576833+00:00
+www.clickterra.net,AVAILABILITY,domains.list,2026-12-31 16:14:52.188063+00:00
+c2.popads.net,AVAILABILITY,domains.list,2026-12-31 16:14:52.414247+00:00
+p22.atemda.com,AVAILABILITY,domains.list,2026-12-31 16:15:15.434265+00:00
+2912a.v.fwmrm.net,AVAILABILITY,domains.list,2026-12-31 16:15:15.620976+00:00
+a.visualrevenue.com,AVAILABILITY,domains.list,2026-12-31 16:15:15.904508+00:00
+ad.directrev.com,AVAILABILITY,domains.list,2026-12-31 16:15:16.335649+00:00
+ad.leadbolt.net,AVAILABILITY,domains.list,2026-12-31 16:15:44.007661+00:00
